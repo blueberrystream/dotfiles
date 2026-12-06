@@ -3,6 +3,7 @@ self_update.auto = true
 tool_update.self_update_first = true
 
 [tools]
+bat = "latest"
 coreutils = "latest"
 eza = "latest"
 fzf = "latest"
