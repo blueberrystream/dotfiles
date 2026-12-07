@@ -16,7 +16,7 @@ uv = "latest"
 tmux = "latest"
 gitui = "latest"
 starship = "latest"
-bat = "latest"
+"github:sharkdp/bat" = { version = "latest", asset_pattern = "bat-*-x86_64-unknown-linux-musl.tar.gz" }
 
 [tools.docker-compose]
 version = "latest"
