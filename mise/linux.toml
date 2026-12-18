@@ -15,6 +15,7 @@ starship = "latest"
 "github:sharkdp/bat" = { version = "latest", asset_pattern = "bat-*-x86_64-unknown-linux-musl.tar.gz" }
 docker-compose = { version = "latest", postinstall = "ln -sf $MISE_TOOL_INSTALL_PATH/docker-compose $HOME/.docker/cli-plugins/docker-compose" }
 "aqua:docker/buildx" = { version = "latest", postinstall = "ln -sf $MISE_TOOL_INSTALL_PATH/docker-cli-plugin-docker-buildx $HOME/.docker/cli-plugins/docker-buildx" }
+"github:localsend/localsend" = { version = "latest", matching = "LocalSend-CLI" }
 
 [settings]
 self_update = { auto = true }
